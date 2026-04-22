@@ -1,0 +1,12 @@
+# Віртуальне середовище
+.venv/
+venv/
+env/
+
+# Кеш Python
+__pycache__/
+*.pyc
+
+# Системні файли ОС
+.DS_Store
+Thumbs.db
